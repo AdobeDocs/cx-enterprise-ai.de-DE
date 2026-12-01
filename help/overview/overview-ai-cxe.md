@@ -16,23 +16,25 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3dc06bee6033c99b8c850e32e0f603be1fb49ed
+source-git-commit: 3ec1855f07f9e291fc7925059dec0d4a8ba5f3b0
 workflow-type: tm+mt
-source-wordcount: '500'
-ht-degree: 5%
+source-wordcount: '561'
+ht-degree: 6%
 ---
 # Informationen zu KI in CX Enterprise
 
-Adobe CX Enterprise-Programme verwenden KI auf zwei komplementäre Arten: **generative KI**, die Sie direkt auffordern, Inhalte zu erstellen oder eine Antwort zu erhalten, und **agentische KI**, die mehrstufige Arbeit in Ihrem Namen und unter Ihrer Aufsicht plant und durchführt. In den folgenden Themen wird allgemein beschrieben, wo die einzelnen KI-Typen in CX Enterprise verfügbar sind.
+[!DNL CX Enterprise Coworker] ist Adobes Agent-Teamkollege für Kundenerlebnis- und Marketing-Arbeit: Sie beschreiben ein Ziel und ein Mitarbeiter plant, führt die Arbeit in allen Ihren Adobe-Programmen aus und validiert sie unter Ihrer Aufsicht. Coworker basiert auf denselben beiden in CX Enterprise verfügbaren KI-Formen - **generative KI**, die Sie direkt auffordern, Inhalte zu erstellen oder eine Antwort zu erhalten, und **agentische KI**, die mehrstufige Arbeiten plant und durchführt - und koordiniert die spezialisierten Experience Platform-Agenten, die in Ihren lizenzierten Programmen verfügbar sind, anstatt sie zu ersetzen.
+
+In den folgenden Themen wird beschrieben, wo generative und agentische KI derzeit in CX Enterprise verfügbar sind und wie sich Coworker, AI Assistant und Experience Platform Agents verhalten.
 
 ## Was in diesem Abschnitt behandelt wird
 
 - **[Über generative KI](./generative-ai.md)** Kataloge, die CX Enterprise-Anwendungen heute generative KI- und KI-Assistentenfunktionen bieten, sodass Sie die Reichweite von genAI für Ihr gesamtes Produktportfolio auf einen Blick sehen können.
-- **[Über die agentische](./agentic-ai.md)**: Erläutert die Funktionsweise von Experience Platform-Agenten und Agent Orchestrator, den Unterschied zwischen Agenten in bestehenden CX Enterprise-Anwendungen und KI-First-Anwendungen und welche Agenten in den einzelnen Programmen verfügbar sind.
-- **[Agent-KI-Überwachung](./monitoring.md)** umfasst die Dashboards, die von Center of Excellence-Teams und anderen Governance-Stakeholdern verwendet werden, um die Akzeptanz, Nutzung und das Feedback von Agenten in Ihrem gesamten Unternehmen zu verfolgen.
-- **[Verbrauch von KI](./ai-credit-consumption.md)** Guthaben: Erläutert, wie Agentenaufträge und Mitarbeitereingaben KI-Guthaben verwenden, wobei die geschätzten Raten nach Agent und Vorgangstyp gruppiert sind, sodass Sie die Nutzung planen und budgetieren können.
-- **[Generative AI-Inhaltstransparenz](../content-transparency.md)** beschreibt, wie Adobe automatisch C2PA-Metadaten an von GenAI generierte und von GenAI bearbeitete Inhalte anhängt, um Ihnen dabei zu helfen, die Offenlegungspflichten Ihres Unternehmens zu verstehen.
-- **[CX Enterprise Agent-Tools](https://experienceleague.adobe.com/de/docs/cx-enterprise-agentic-tools/using/overview)** sind Video-Tutorials, die zusätzliche Agentenkompetenzen und -Tools behandeln und CX Enterprise-Agenten erweitern.
+- **[Über die agentische KI](./agentic-ai.md)** Erläutert die Funktionsweise von Experience Platform-Agenten und Agent Orchestrator, den Unterschied zwischen Agenten in bestehenden CX Enterprise-Anwendungen und KI-First-Anwendungen und welche Agenten in den einzelnen Programmen verfügbar sind.
+- **[Die Überwachung der agenten KI](./monitoring.md)** umfasst die Dashboards, die die Center of Excellence-Teams und andere Governance-Stakeholder verwenden, um die Akzeptanz, Nutzung und das Feedback von Agenten in Ihrem gesamten Unternehmen zu verfolgen.
+- **[Nutzung von KI-Guthaben](./ai-credit-consumption.md)** Erläutert, wie Agent-Vorgänge und Eingaben von Kollegen KI-Guthaben verwenden, wobei die geschätzten Raten nach Agent und Vorgangstyp aufgeschlüsselt sind, sodass Sie die Nutzung planen und budgetieren können.
+- **[Inhaltstransparenz durch generative KI](../content-transparency.md)** beschreibt, wie Adobe automatisch C2PA-Metadaten an von GenAI generierte und von GenAI bearbeitete Inhalte anhängt, um Ihnen dabei zu helfen, die Offenlegungspflichten Ihres Unternehmens zu verstehen.
+- **[CX Enterprise Agent-Tools](https://experienceleague.adobe.com/de/docs/cx-enterprise-agentic-tools/using/overview)** sind Video-Tutorials, die zusätzliche Agentenkompetenzen und Tools abdecken, welche CX Enterprise-Agenten erweitern.
 
 ## Voraussetzungen {#before-you-begin}
 
@@ -40,7 +42,7 @@ Bevor Ihre Teams mit der Verwendung von Coworker, AI Assistant oder Agent AI beg
 
 ### Zugriffsanforderungen
 
-Ihr Adobe-Administrator muss die entsprechenden Berechtigungen erteilen, damit Benutzer auf den KI-Assistenten und die Experience Platform-Agenten zugreifen können. Die Anforderungen variieren je nach Anwendung. Weitere Informationen finden [&#x200B; unter &#x200B;](../agents/agent-orchestrator.md#access) im Agent Orchestrator-Handbuch. Der Zugriff auf CX Enterprise Coworker wird separat eingeführt. Dies erfolgt im Rahmen von auf der Berechtigung basierenden Tests. Unter &quot;[-Test](../agents/trial.md) erfahren Sie, wie Ihr Unternehmen Zugriff erhalten kann.
+Ihr Adobe-Administrator muss die entsprechenden Berechtigungen erteilen, damit Benutzer auf den KI-Assistenten und die Experience Platform-Agenten zugreifen können. Die Anforderungen variieren je nach Anwendung. Weitere Informationen finden Sie unter [Zugriff](../agents/agent-orchestrator.md#access) im Agent Orchestrator-Handbuch. Der Zugriff auf CX Enterprise Coworker wird separat durch berechtigungsbasierte Tests eingeführt. Unter [Coworker Trial](../agents/trial.md) erfahren Sie, wie Ihr Unternehmen Zugriff erhalten kann.
 
 ### Datenschutz und Sicherheit
 
@@ -48,8 +50,8 @@ KI-Assistent und Experience Platform-Agenten priorisieren Datenschutz, Sicherhei
 
 ## Erste Schritte
 
-1. Lesen Sie **Über generative KI** und **Über agentische KI**, um die beiden verfügbaren KI-Formen zu verstehen und zu erfahren, wo jede bereits in Ihren lizenzierten Anwendungen verfügbar ist.
-1. Lesen Sie **KI-Guthaben - Konsum**, um zu verstehen, wie sich die Nutzung in Kosten niederschlägt, damit Sie im Finanzwesen und bei der Beschaffung Erwartungen definieren können.
-1. Richten Sie **Agent-KI-Überwachung** Dashboard-Berechtigungen für Ihr Governance-Team ein, damit Akzeptanz und Nutzung vom ersten Tag an sichtbar sind.
-1. Lesen Sie **Generative AI-Inhaltstransparenz**, um zu verstehen, welche Offenlegungen automatisch auf KI-generierte Inhalte angewendet werden, die Ihre Teams veröffentlichen.
-1. Arbeiten Sie mit Ihrem Adobe-Administrator zusammen, um die oben genannten **Bevor Sie beginnen**-Zugriffsanforderungen abzuschließen, und verweisen Sie die Benutzer dann auf [KI in CX Enterprise-Anwendungen](../home.md), um praktische Anleitungen zu KI-Assistenten, Agent Orchestrator und CX Enterprise Coworker zu erhalten.
+1. Lesen Sie **Informationen zur generativen KI** und **Informationen zur agenten KI**, um die beiden verfügbaren Formen der KI zu verstehen und zu erfahren, wo jede bereits in Ihren lizenzierten Programmen live ist.
+1. Lesen Sie **Nutzung von KI-Guthaben**, um zu verstehen, wie sich Nutzung in Kosten niederschlägt, damit Sie bei Finanzen und Beschaffung Erwartungen wecken können.
+1. Richten Sie **Dashboard-Berechtigungen für die Überwachung der Agent-KI** für Ihr Governance-Team ein, damit Akzeptanz und Nutzung vom ersten Tag an sichtbar sind.
+1. Lesen Sie **Generative KI-Inhaltstransparenz**, um zu verstehen, welche Offenlegungen automatisch auf KI-generierte Inhalte angewendet werden, die Ihre Teams veröffentlichen.
+1. Arbeiten Sie mit Ihrem Adobe-Administrator zusammen, um die **abzuschließen, bevor Sie mit den** Zugriffsanforderungen oben beginnen, und verweisen Sie die Benutzer dann auf [KI in CX Enterprise-Anwendungen](../home.md), um praktische Anleitungen für den KI-Assistenten, Agent Orchestrator und den CX Enterprise-[Kollegen](https://experienceleague.adobe.com/de/docs/coworker/content/home) zu erhalten.
