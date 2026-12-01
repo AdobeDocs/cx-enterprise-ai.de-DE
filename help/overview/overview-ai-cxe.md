@@ -16,14 +16,14 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3ec1855f07f9e291fc7925059dec0d4a8ba5f3b0
+source-git-commit: 3d7d953c7a214bdfcf8fab3f81bf9fa2502dae55
 workflow-type: tm+mt
-source-wordcount: '561'
+source-wordcount: '576'
 ht-degree: 6%
 ---
 # Informationen zu KI in CX Enterprise
 
-[!DNL CX Enterprise Coworker] ist Adobes Agent-Teamkollege für Kundenerlebnis- und Marketing-Arbeit: Sie beschreiben ein Ziel und ein Mitarbeiter plant, führt die Arbeit in allen Ihren Adobe-Programmen aus und validiert sie unter Ihrer Aufsicht. Coworker basiert auf denselben beiden in CX Enterprise verfügbaren KI-Formen - **generative KI**, die Sie direkt auffordern, Inhalte zu erstellen oder eine Antwort zu erhalten, und **agentische KI**, die mehrstufige Arbeiten plant und durchführt - und koordiniert die spezialisierten Experience Platform-Agenten, die in Ihren lizenzierten Programmen verfügbar sind, anstatt sie zu ersetzen.
+[!DNL CX Enterprise Coworker] ist Adobes Agent-Teamkollege für Kundenerlebnis- und Marketing-Arbeit: Sie beschreiben ein Ziel und ein Mitarbeiter plant, führt die Arbeit in allen Ihren Adobe-Programmen aus und validiert sie unter Ihrer Aufsicht. Die Orchestrierungs-Engine von Coworker ist eine Weiterentwicklung des Adobe Experience Platform Agent Orchestrator und funktioniert neben den spezialisierten Experience Platform-Agenten, die bereits in Ihren lizenzierten Anwendungen verfügbar sind, anstatt sie zu ersetzen. Adobe CX Enterprise-Programme verwenden KI auf zwei komplementäre Arten: **generative KI**, die Sie direkt auffordern, Inhalte zu erstellen oder eine Antwort zu erhalten, und **agentische KI**, die mehrstufige Arbeit in Ihrem Namen und unter Ihrer Aufsicht plant und durchführt.
 
 In den folgenden Themen wird beschrieben, wo generative und agentische KI derzeit in CX Enterprise verfügbar sind und wie sich Coworker, AI Assistant und Experience Platform Agents verhalten.
 
