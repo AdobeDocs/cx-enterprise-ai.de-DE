@@ -5,9 +5,9 @@ user-guide-description: Erfahren Sie anhand praktischer Dokumentation, Implement
 description: Erfahren Sie mehr über KI-Tools in CX Enterprise. Verbessern Sie Ihr Produktwissen und erhalten Sie operative Erkenntnisse mithilfe von KI in CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: e37384909f970135bf01575808b27d0283b6e951
+source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '219'
 ht-degree: 21%
 ---
 
@@ -30,7 +30,6 @@ ht-degree: 21%
 - Agent-KI {#agents}
   - [Agent Orchestrator](./agents/agent-orchestrator.md)
   - [Audience Agent](./agents/audience.md)
-  - [Data Insights Agent](./agents/cja-data-insights-agent.md)
   - [Data Management Agent](./agents/data-management.md)
   - [Experimentationsagent](./agents/agent-experiment.md)
   - [Field Discovery Agent](./agents/field-discovery-agent.md)
@@ -48,7 +47,7 @@ ht-degree: 21%
   - {hide-from-toc}[Real-Time CDP MCP-Betaversion](./mcp/beta/rtcdp-mcp.md)
   - Erste Schritte {#mcp-get-started}
     - {hide-from-toc}[Zugriff auf CX Coworker Gateway-Tools](./mcp/access.md)
-    - {hide-from-toc}[Installieren von CX Coworker Gateway](./mcp/install.md)
+    - {hide-from-toc}[CX Coworker-Gateway installieren](./mcp/install.md)
     - {hide-from-toc}[Sitzungskontext-Tools im CX Coworker-Gateway](./mcp/context-tools.md)
   - Produkt-Tools {#mcp-product-tools}
     - {hide-from-toc}[Real-Time CDP-Tools](./mcp/rtcdp-mcp.md)
@@ -56,5 +55,5 @@ ht-degree: 21%
     - {hide-from-toc}[Journey Optimizer-Tools](./mcp/ajo-mcp.md)
     - {hide-from-toc}[Customer Journey Analytics-Tools](./mcp/cja-mcp.md)
     - {hide-from-toc}[Adobe Analytics-Tools](./mcp/analytics-mcp.md)
-    - [Workfront](https://experienceleague.adobe.com/de/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
-    - [Target](https://experienceleague.adobe.com/de/docs/target/using/mcp/target-mcp)
+    - [Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
+    - [Target](https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp)
