@@ -23,7 +23,7 @@ Sie können die Adobe Real-Time CDP-MCP-Integration verwenden, um Zielgruppen, Z
 >
 >Die Beta von [!DNL Real-Time CDP] MCP endet am 31. Januar 2027. Nach diesem Datum können Sie keine MCP-Clients mehr mit dem Beta-Server verbinden.
 >
->Verwenden Sie [Adobe CX Enterprise Coworker für KI-Plattformen](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}, um mit [!DNL Real-Time CDP] weiter zu arbeiten.
+>Verwenden Sie [Adobe CX Enterprise Coworker für KI-Plattformen](https://experienceleague.adobe.com/de/docs/coworker/content/ai-platforms){target="_blank"}, um mit [!DNL Real-Time CDP] weiter zu arbeiten.
 >Überprüfen Sie die Voraussetzungen und Setup-Anweisungen für [!DNL Claude], [!DNL ChatGPT] oder [!DNL Microsoft Copilot].
 
 >[!AVAILABILITY]
@@ -87,7 +87,7 @@ Der Real-Time CDP MCP-Server ist für die **Überwachung und Klassifizierung** a
 
 Die Beta von [!DNL Real-Time CDP] MCP endet am 31. Januar 2027. Diese Verbindungsanweisungen gelten für Organisationen, die bereits Zugriff auf Beta haben.
 
-Um mit [!DNL Real-Time CDP] weiter arbeiten zu können, lesen Sie die [Voraussetzungen für Mitarbeiter und Einrichtungsanweisungen](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}.
+Um mit [!DNL Real-Time CDP] weiter arbeiten zu können, lesen Sie die [Voraussetzungen für Mitarbeiter und Einrichtungsanweisungen](https://experienceleague.adobe.com/de/docs/coworker/content/ai-platforms){target="_blank"}.
 
 ## Voraussetzungen {#mcp-prerequisites}
 
@@ -265,7 +265,7 @@ Der Real-Time CDP-MCP-Server funktioniert mit jedem Client, der Remote-MCP-Serve
 
 +++Wie erhalte ich Zugriff?
 
-Verwenden Sie [Adobe CX Enterprise Coworker für KI-Plattformen](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}, um mit [!DNL Real-Time CDP] weiter zu arbeiten. Überprüfen Sie die Voraussetzungen und Setup-Anweisungen. Das MCP Beta endet am 31. Januar 2027.
+Verwenden Sie [Adobe CX Enterprise Coworker für KI-Plattformen](https://experienceleague.adobe.com/de/docs/coworker/content/ai-platforms){target="_blank"}, um mit [!DNL Real-Time CDP] weiter zu arbeiten. Überprüfen Sie die Voraussetzungen und Setup-Anweisungen. Das MCP Beta endet am 31. Januar 2027.
 +++
 
 +++Wie funktioniert die Authentifizierung?
