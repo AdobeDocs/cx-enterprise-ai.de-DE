@@ -25,21 +25,21 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 9dab42a742d258dd7d3dea3ae555a6f8b3ecac9b
+source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
 workflow-type: tm+mt
-source-wordcount: '800'
+source-wordcount: '797'
 ht-degree: 4%
 ---
 # KI in CX Enterprise-Anwendungen
 
 In diesem Handbuch werden die in Adobe CX Enterprise verfügbaren KI-Funktionen vorgestellt: Mitarbeiter, KI-Assistent und Agent Orchestrator mit den von ihm unterstützten Experience Platform-Agenten. Beginnen Sie mit der unten stehenden Übersicht, um zu verstehen, wie diese Funktionen zusammenhängen, und folgen Sie dann den Links, um den Zugriff einzurichten, die Nutzung zu überwachen und das Beste aus jeder einzelnen herauszuholen.
 
-- [Über generative KI](./overview/generative-ai.md) beschreibt, welche CX Enterprise-Programme generative KI und den KI-Assistenten unterstützen und wie sie sich vergleichen.
-- [Über die agentische KI](./overview/agentic-ai.md) erläutert, wie die agentische KI in bestehenden CX Enterprise-Programmen und KI-First-Programmen funktioniert, und listet die in den einzelnen Programmen verfügbaren Agenten auf.
-- [KI-Überwachung](./overview/monitoring.md) umfasst die Dashboards für KI-Assistenten, die die Akzeptanz, Nutzung, Feedback und Nutzung von KI-Krediten durch Agenten verfolgen.
-- [Verbrauch von KI](./overview/ai-credit-consumption.md)Guthaben: Erläutert, wie Agentenaufträge KI-Guthaben verwenden, wobei die geschätzten Verbrauchsraten nach Agent und Vorgangstyp aufgeschlüsselt sind.
+- [Über generative KI](./overview/generative-ai.md) beschreibt, welche CX Enterprise-Programme generative KI und den KI-Assistenten unterstützen und wie sie miteinander verglichen werden.
+- [Über die agentische KI](./overview/agentic-ai.md) Erklärt, wie die agentische KI sowohl in bestehenden CX Enterprise-Programmen als auch in AI-First-Programmen funktioniert, und listet die in den einzelnen Programmen verfügbaren Agenten auf.
+- Die [KI-Überwachung](./overview/monitoring.md) umfasst die Dashboards der KI-Assistenten, die die Akzeptanz, Nutzung, das Feedback und die KI-Kreditnutzung von Agenten verfolgen.
+- [Nutzung von KI-Guthaben](./overview/ai-credit-consumption.md) Erläutert, wie Agentenaufträge KI-Guthaben verbrauchen, mit geschätzten Verbrauchsraten nach Agent und Vorgangstyp.
 - [Generative KI-Inhaltstransparenz](./content-transparency.md) erklärt, wie Adobe automatisch C2PA-Metadaten an GenAI-generierte und GenAI-bearbeitete Inhalte in CX Enterprise-Programmen anhängt.
-- [CX Enterprise Agent-Tools](https://experienceleague.adobe.com/de/docs/cx-enterprise-agentic-tools/using/overview) Behandeln Sie zusätzliche Agentenkompetenzen und -Tools, die CX Enterprise-Agenten erweitern (Video-Tutorials).
+- [CX Enterprise Agent-Tools](https://experienceleague.adobe.com/de/docs/cx-enterprise-agentic-tools/using/overview) decken zusätzliche Agentenkompetenzen und -Tools ab, die CX Enterprise-Agenten erweitern (Video-Tutorials).
 
 ## Coworker
 
@@ -47,32 +47,31 @@ Bei Coworker handelt es sich um eine agentenorientierte Weiterentwicklung des KI
 
 Coworker includes:
 
-- **[Coworker Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/overview)**: Eine Gesprächsoberfläche zum Untersuchen Ihrer Daten, Überprüfen von Zielgruppen und Journey und Ausführen mehrstufiger Aufgaben in CX Enterprise-Programmen.
-- **[Mitarbeiter für Teams](https://experienceleague.adobe.com/de/docs/coworker/content/campaigns/overview)**: Eine KI-native Anwendung, die Kampagnen-Briefing, Zielgruppenbildung, Inhaltserstellung, Journey-Design und Proofing in einem einzigen Gesprächserlebnis zusammenfasst. Es verwendet integrierte Vorlagen, Best Practices und eine Eingabeaufforderung, um kleine, agile Teams bei der schnellen Durchführung von Kampagnen zu unterstützen. Weitere Informationen zu [Adobe for Business](https://business.adobe.com/de/products/cx-enterprise-coworker/teams.html).
-- **Coworker Projects** (in Kürze verfügbar): Ein einheitlicher Arbeitsbereich zur Automatisierung von End-to-End-Orchestrierungs-Workflows für das Kundenerlebnis, der Teams bei der Koordinierung von Aufgaben, Genehmigungen und Ausführungen unterstützt, um Ergebnisse von der Strategie bis zur Bereitstellung zu erzielen. Die Dokumentation für Projekte wird in Kürze verfügbar sein.
+- **[Coworker Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/overview)**: Eine Konversationsoberfläche zum Untersuchen Ihrer Daten, Validieren von Zielgruppen und Journeys und Ausführen mehrstufiger Aufgaben in CX Enterprise-Programmen.
+- **[Teamkollege](https://experienceleague.adobe.com/de/docs/coworker/content/campaigns/overview)**: Eine KI-native Anwendung, die Kampagnen-Briefing, Zielgruppenbildung, Inhaltserstellung, Journey-Design und Proofing in einem einzigen Gesprächserlebnis zusammenfasst. Es verwendet integrierte Vorlagen, Best Practices und eine Eingabeaufforderung, um kleine, agile Teams bei der schnellen Durchführung von Kampagnen zu unterstützen. Weitere Informationen zu [Adobe for Business](https://business.adobe.com/de/products/cx-enterprise-coworker/teams.html).
+- **Partnerprojekte** (in Kürze verfügbar): Ein einheitlicher Arbeitsbereich zur Automatisierung von End-to-End-Workflows zur Orchestrierung von Kundenerlebnissen, der Teams bei der Koordinierung von Aufgaben, Genehmigungen und der Ausführung unterstützt, um Ergebnisse von der Strategie bis zur Bereitstellung zu erzielen. Die Dokumentation für Projekte wird in Kürze verfügbar sein.
 
 Berechtigte Kunden werden schrittweise von KI-Assistent und Experience Platform-Agenten auf den Coworker Chat umgestellt.
 
 ### Ressourcen für Kollegen
 
-- Lesen Sie [Testversion für Mitarbeiter](./agents/trial.md), um mehr über die Berechtigung zur Testversion, die Verwendung von KI-Guthaben und den Zugriff darauf zu erfahren.
-- Siehe [Startseite der &#x200B;](https://experienceleague.adobe.com/de/docs/coworker/content/home)-Hilfe) für alle Inhalte für Kollegen.
+- Lesen Sie [Testversion für Kollegen](./agents/trial.md), um mehr über die Testeignung, die Verwendung von KI-Gutschriften und den Zugriff darauf zu erfahren.
+- Siehe [Startseite der Mitarbeiter-Hilfe](https://experienceleague.adobe.com/de/docs/coworker/content/home) für alle Inhalte der Mitarbeiter.
 - Informationen zur Replikation von Sandbox-zu-Sandbox-Objekten finden Sie unter [Sandbox Tooling Agent Skills](https://experienceleague.adobe.com/de/docs/coworker/content/chat/use-cases/sandbox-tooling/sandbox-tooling).
 
 ## KI-Assistent
 
-[AI Assistant](./ai-assistant/ai-assistant-ui.md) ist ein konversatives, generatives KI-Tool, das in Adobe Experience Platform-basierten Anwendungen verfügbar ist. Sie können damit Produktkenntnisse erwerben, Probleme beheben, betriebliche Erkenntnisse gewinnen und auf Experience Platform-Agenten zugreifen - alles über eine Vollbild- oder Leistenansichtsoberfläche in natürlicher Sprache.
+Der [KI-Assistent](./ai-assistant/ai-assistant-ui.md) ist ein konversatives, generatives KI-Tool, das in Adobe Experience Platform-basierten Anwendungen verfügbar ist. Sie können damit Produktkenntnisse erwerben, Probleme beheben, betriebliche Erkenntnisse gewinnen und auf Experience Platform-Agenten zugreifen - alles über eine Vollbild- oder Leistenansichtsoberfläche in natürlicher Sprache.
 
-Informationen zum Navigieren in der Benutzeroberfläche finden Sie im Handbuch [Benutzeroberfläche des KI-Assistenten](./ai-assistant/ai-assistant-ui.md). Beispielaufforderungen nach Agent finden Sie unter [Bibliothek für Eingabeaufforderungen](./ai-assistant/prompt-library.md).
+Informationen zum Navigieren in der Benutzeroberfläche finden Sie im Handbuch zur Benutzeroberfläche des [KI-Assistenten](./ai-assistant/ai-assistant-ui.md). Beispielaufforderungen nach Agent finden Sie in der [Aufforderungsbibliothek](./ai-assistant/prompt-library.md).
 
 ## Agent Orchestrator- und Experience Platform-Agenten
 
-[Agent Orchestrator](./agents/agent-orchestrator.md) ist die Agentenebene, auf der Experience Platform-Agenten basieren. Wenn Sie eine Frage an den KI-Assistenten stellen, plant Agent Orchestrator die Arbeit, ruft die zu ihrer Beantwortung erforderlichen Spezialisten auf und gibt eine einheitliche Antwort zurück - alles unter menschlicher Aufsicht.
+[Agent Orchestrator](./agents/agent-orchestrator.md) ist die Agent-Ebene, auf der Experience Platform-Agenten basieren. Wenn Sie eine Frage an den KI-Assistenten stellen, plant Agent Orchestrator die Arbeit, ruft die zu ihrer Beantwortung erforderlichen Spezialisten auf und gibt eine einheitliche Antwort zurück - alles unter menschlicher Aufsicht.
 
 Die folgenden Experience Platform-Agenten sind in diesem Handbuch dokumentiert:
 
 - [Audience Agent](./agents/audience.md)
-- [Data Insights Agent](./agents/cja-data-insights-agent.md)
 - [Experimentation Agent](./agents/agent-experiment.md)
 - [Field Discovery Agent](./agents/field-discovery-agent.md)
 - [Journey Agent](./agents/ajo-agent.md)
@@ -105,15 +104,15 @@ Before you use any of these tools, see [Before you begin](./overview/overview-ai
 
 Befolgen Sie die folgenden Best Practices, um die Erfahrungen Ihres KI-Assistenten oder -Mitarbeiters optimal zu nutzen:
 
-- **Seien Sie spezifisch** in Ihren Eingabeaufforderungen, um zielgerichtete und relevante Erkenntnisse zu erhalten.
-- **Überprüfen der Antworten** indem Sie die Zitate der Quelle und die Begründungen lesen.
-- **Verwenden Sie die**, um sicherzustellen, dass für Ihre Fragen die relevantesten Datenquellen verwendet werden.
+- **Seien Sie bei Ihren Eingabeaufforderungen spezifisch**, um zielgerichtete und relevante Einblicke zu erhalten.
+- **Überprüfen Sie die Antworten**, indem Sie die Zitate der Quelle und die Begründungen überprüfen.
+- **Verwenden Sie die Kontexteinstellung**, um sicherzustellen, dass für Ihre Fragen die relevantesten Datenquellen verwendet werden.
 - **Feedback geben**, um die Leistung und Genauigkeit im Laufe der Zeit zu verbessern.
-- **Kombinieren Sie** Einblicke aus mehreren Agenten für eine umfassendere Analyse.
+- **Kombinieren Sie Einblicke** aus mehreren Agenten für eine umfassendere Analyse.
 
 ## Rechtliche Erwägungen
 
 Der KI-Assistent unterstützt Antworten derzeit nur auf Englisch, und Sprachmodelle machen gelegentlich Fehler. Überprüfen Sie immer die bereitgestellten Informationen und verwenden Sie die in den einzelnen Antworten enthaltenen Begründungsschritte, um zu verstehen, wie sie generiert wurden. Ausführliche Informationen finden Sie im [Haftungsausschluss](./ai-assistant/legal-disclaimer.md).
 
-Adobe hängt C2PA-Metadaten auch automatisch an GenAI-generierte und GenAI-bearbeitete Inhalte in CX Enterprise-Anwendungen an, um generative KI-Transparenzvorschriften zu erfüllen. Weitere Informationen finden Sie [Inhaltstransparenz mit generativer KI](./content-transparency.md).
+Adobe hängt C2PA-Metadaten auch automatisch an GenAI-generierte und GenAI-bearbeitete Inhalte in CX Enterprise-Anwendungen an, um generative KI-Transparenzvorschriften zu erfüllen. Weitere Informationen finden Sie unter [Inhaltstransparenz bei generativer KI](./content-transparency.md).
 
