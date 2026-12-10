@@ -5,10 +5,10 @@ user-guide-description: Erfahren Sie anhand praktischer Dokumentation, Implement
 description: Erfahren Sie mehr über KI-Tools in CX Enterprise. Verbessern Sie Ihr Produktwissen und erhalten Sie operative Erkenntnisse mithilfe von KI in CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '219'
-ht-degree: 21%
+source-wordcount: '215'
+ht-degree: 22%
 ---
 
 # KI in CX Enterprise {#experience-cloud-ai}
@@ -50,7 +50,6 @@ ht-degree: 21%
     - {hide-from-toc}[CX Coworker-Gateway installieren](./mcp/install.md)
     - {hide-from-toc}[Sitzungskontext-Tools im CX Coworker-Gateway](./mcp/context-tools.md)
   - Produkt-Tools {#mcp-product-tools}
-    - {hide-from-toc}[Real-Time CDP-Tools](./mcp/rtcdp-mcp.md)
     - {hide-from-toc}[Experience Platform-Tools](./mcp/aep-mcp.md)
     - {hide-from-toc}[Journey Optimizer-Tools](./mcp/ajo-mcp.md)
     - {hide-from-toc}[Customer Journey Analytics-Tools](./mcp/cja-mcp.md)

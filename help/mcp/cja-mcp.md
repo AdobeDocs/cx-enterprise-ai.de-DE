@@ -2,19 +2,19 @@
 title: Customer Journey Analytics-Tools in CX Coworker Gateway
 description: Erfahren Sie, welche Adobe Customer Journey Analytics-Tools über Adobe CX Coworker Gateway verfügbar sind.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '673'
+source-wordcount: '670'
 ht-degree: 4%
 ---
 
 # Customer Journey Analytics-Tools in Adobe CX Coworker Gateway {#cja-mcp}
 
-Verwenden Sie die Customer Journey Analytics-Produkt-Tools, um Datenansichten zu untersuchen, Dimensionen und Metriken zu ermitteln, Berichte auszuführen und ausgewählte Analytics-Komponenten über einen MCP-kompatiblen Client zu verwalten. Diese Tools sind über das [CX Coworker-Gateway verfügbar](overview.md) wenn Ihr Konto über die erforderliche Customer Journey Analytics-Lizenz und -Berechtigungen verfügt.
+Verwenden Sie die Customer Journey Analytics-Produkt-Tools, um Datenansichten zu untersuchen, Dimensionen und Metriken zu ermitteln, Berichte auszuführen und ausgewählte Analytics-Komponenten über einen MCP-kompatiblen Client zu verwalten. Diese Tools sind über das [CX Coworker-Gateway](overview.md) verfügbar, wenn Ihr Konto über die erforderliche Customer Journey Analytics-Lizenz und -Berechtigungen verfügt.
 
 >[!AVAILABILITY]
 >
->Customer Journey Analytics-Tools stehen Kunden mit einer Customer Journey Analytics-Lizenz zur Verfügung. Der Zugriff wird in Adobe Admin Console durch die Berechtigung **MCP** Zugriff) gesteuert. Siehe [Zugriff auf CX Coworker Gateway-Tools](access.md).
+>Customer Journey Analytics-Tools stehen Kunden mit einer Customer Journey Analytics-Lizenz zur Verfügung. Der Zugriff wird durch die Zugriffsberechtigung **MCP** in Adobe Admin Console gesteuert. Siehe [Zugriff auf CX Coworker Gateway-Tools](access.md).
 
 ## Wichtigste Funktionen {#mcp-capabilities}
 
@@ -28,7 +28,7 @@ Customer Journey Analytics-Tools unterstützen gesteuerte Analytics-Workflows vo
 
 >[!IMPORTANT]
 >
->Im Gegensatz zu den schreibgeschützten [Real-Time CDP](rtcdp-mcp.md)-, [Experience Platform](aep-mcp.md)- und [Journey Optimizer](ajo-mcp.md)-Tools umfassen Customer Journey Analytics-Tools Schreibvorgänge. Sie können Segmente, berechnete Metriken, Datumsbereiche, Projekte und Zielgruppen erstellen und aktualisieren. Überprüfen und validieren Sie alle von MCP initiierten Änderungen, bevor Sie sich auf sie verlassen.
+>Im Gegensatz zu den schreibgeschützten [!DNL Real-Time CDP]-, [Experience Platform](aep-mcp.md)- und [Journey Optimizer](ajo-mcp.md)-Produkt-Tools umfassen Customer Journey Analytics-Tools Schreibvorgänge. Sie können Segmente, berechnete Metriken, Datumsbereiche, Projekte und Zielgruppen erstellen und aktualisieren. Überprüfen und validieren Sie alle von MCP initiierten Änderungen, bevor Sie sich auf sie verlassen.
 
 ## Verfügbare Tools {#mcp-tools}
 
@@ -61,21 +61,21 @@ Customer Journey Analytics-Tools unterstützen gesteuerte Analytics-Workflows vo
 | Erstellen und aktualisieren | `upsertProject` | Erstellt ein neues Workspace-Projekt oder ändert ein vorhandenes. |
 | Erstellen und aktualisieren | `upsertAudience` | Erstellt eine neue Zielgruppendefinition oder ändert eine vorhandene. |
 
-## Beispiel-Eingabeaufforderungen {#mcp-use-cases}
+## Beispiel-Prompts {#mcp-use-cases}
 
 | Ziel | Prompt-Beispiel |
 | --- | --- |
 | Auflisten von Datenansichten | „Listen Sie die Datenansichten auf, die mir in Customer Journey Analytics zur Verfügung stehen.“ |
-| Entdecken von Komponenten | „Ermitteln Sie Metriken zum Umsatz in der `[data view name]`.“ |
+| Entdecken von Komponenten | „Ermitteln Sie Metriken zum Umsatz in der Datenansicht `[data view name]`.“ |
 | Bericht ausführen | „Trendbericht der Bestellungen nach Monat für das letzte Quartal ausführen.“ |
 | Metrik aufschlüsseln | „Zeigen Sie mir die 10 beliebtesten Marketing-Kanäle nach Besuchen, aufgeschlüsselt nach Gerätetyp.“ |
-| Überprüfen einer Komponente | „Beschreiben Sie die `[segment name]` und zeigen Sie mir ihre Definition an.“ |
+| Überprüfen einer Komponente | „Beschreiben Sie das Segment `[segment name]` und zeigen Sie mir seine Definition an.“ |
 | Audit-Nutzung | „Welche Dimensionen werden in meinen Projekten am häufigsten verwendet?“ |
 | Erstellen eines Segments | „Erstellen Sie ein Segment für Benutzer, die die Preisseite in den letzten 30 Tagen aufgerufen haben.“ |
 
 ## Produktkontext und Berechtigungen {#mcp-context}
 
-Ihr Konto muss zu einem Customer Journey Analytics-Produktprofil gehören, das das Berechtigungselement **MCP-Zugriff** enthält, das von einem System- oder Produktadministrator in Adobe Admin Console gewährt wurde.
+Ihr Konto muss zu einem Customer Journey Analytics-Produktprofil gehören, das das von einem System- oder Produktadministrator in Adobe Admin Console gewährte **MCP-Zugriffselement** enthält.
 
 Produktberechtigungen sind weiterhin gültig. Ihr Konto muss in der Lage sein, die von Ihnen abgefragten Datenansichten, Komponenten, Projekte und Zielgruppen anzuzeigen, und muss über die entsprechenden Produktberechtigungen für Schreibvorgänge wie das Erstellen oder Aktualisieren von Segmenten, berechneten Metriken, Datumsbereichen, Projekten oder Zielgruppen verfügen.
 
