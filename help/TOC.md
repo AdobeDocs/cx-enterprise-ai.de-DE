@@ -5,9 +5,9 @@ user-guide-description: Erfahren Sie anhand praktischer Dokumentation, Implement
 description: Erfahren Sie mehr über KI-Tools in CX Enterprise. Verbessern Sie Ihr Produktwissen und erhalten Sie operative Erkenntnisse mithilfe von KI in CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
+source-git-commit: 42ebec1030b1b39bee8c9034ef3aae00c6ddf69b
 workflow-type: tm+mt
-source-wordcount: '215'
+source-wordcount: '218'
 ht-degree: 22%
 ---
 
@@ -30,6 +30,7 @@ ht-degree: 22%
 - Agent-KI {#agents}
   - [Agent Orchestrator](./agents/agent-orchestrator.md)
   - [Audience Agent](./agents/audience.md)
+  - [Data Insights Agent](./agents/cja-data-insights-agent.md)
   - [Data Management Agent](./agents/data-management.md)
   - [Experimentationsagent](./agents/agent-experiment.md)
   - [Field Discovery Agent](./agents/field-discovery-agent.md)
@@ -54,5 +55,5 @@ ht-degree: 22%
     - {hide-from-toc}[Journey Optimizer-Tools](./mcp/ajo-mcp.md)
     - {hide-from-toc}[Customer Journey Analytics-Tools](./mcp/cja-mcp.md)
     - {hide-from-toc}[Adobe Analytics-Tools](./mcp/analytics-mcp.md)
-    - [Workfront](https://experienceleague.adobe.com/de/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
-    - [Target](https://experienceleague.adobe.com/de/docs/target/using/mcp/target-mcp)
+    - [Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
+    - [Target](https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp)
