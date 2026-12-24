@@ -33,14 +33,14 @@ Die folgenden vier Data Management-Agentenfähigkeiten sind verfügbar.
 
 Verwenden Sie die Fähigkeiten von Data Management-Agenten, wenn Sie Erlebnisereignis-Datensätze finden und analysieren und eine Data-Lake-Aufbewahrungsrichtlinie festlegen, ändern oder entfernen müssen.
 
-Wenn Sie sich nicht sicher sind, ob eine Data-Lake-Aufbewahrungsrichtlinie die richtige Option für Ihr Ziel ist, lesen Sie [Auswählen der richtigen Data-Lifecycle-Management-Funktion](https://experienceleague.adobe.com/en/docs/experience-platform/data-lifecycle/choose-a-capability), um die verfügbaren Aufbewahrungs- und Löschoptionen zu vergleichen.
+Wenn Sie sich nicht sicher sind, ob eine Data-Lake-Aufbewahrungsrichtlinie die richtige Option für Ihr Ziel ist, lesen Sie [Auswählen der richtigen Data-Lifecycle-Management-Funktion](https://experienceleague.adobe.com/de/docs/experience-platform/data-lifecycle/choose-a-capability), um die verfügbaren Aufbewahrungs- und Löschoptionen zu vergleichen.
 
 Diese Fähigkeiten verwalten nicht die folgenden zugehörigen Funktionen:
 
 - **Aufbewahrungsrichtlinie für Profilspeicher.** Um zu verwalten, wie lange Erlebnisereignisse im Profilspeicher verbleiben, konfigurieren Sie eine Gültigkeitsrichtlinie für Erlebnisereignisse in profilaktivierten Erlebnisereignis-Datensätzen. Siehe Ablauf von [Erlebnisereignissen](https://experienceleague.adobe.com/de/docs/experience-platform/profile/event-expirations).
 - Ablauf von **Sandbox-weiten Daten pseudonymer Profile.** Informationen zum automatischen Löschen pseudonymer Profildaten in einer Sandbox, sobald sie die konfigurierten Bedingungen erfüllen, finden Sie unter [Pseudonyme Profile](https://experienceleague.adobe.com/de/docs/experience-platform/profile/pseudonymous-profiles).
-- **Datensatzgültigkeit.** Informationen zum Planen des Löschens eines gesamten Datensatzes für ein künftiges Datum finden Sie unter [Datensatzgültigkeit](https://experienceleague.adobe.com/en/docs/experience-platform/data-lifecycle/ui/dataset-expiration).
-- **Datensatz löschen.** Informationen zum Entfernen einzelner Profildatensätze aus Datenschutz- oder Hygienegründen finden Sie unter [Löschen von Datensätzen](https://experienceleague.adobe.com/en/docs/experience-platform/data-lifecycle/ui/record-delete).
+- **Datensatzgültigkeit.** Informationen zum Planen des Löschens eines gesamten Datensatzes für ein künftiges Datum finden Sie unter [Datensatzgültigkeit](https://experienceleague.adobe.com/de/docs/experience-platform/data-lifecycle/ui/dataset-expiration).
+- **Datensatz löschen.** Informationen zum Entfernen einzelner Profildatensätze aus Datenschutz- oder Hygienegründen finden Sie unter [Löschen von Datensätzen](https://experienceleague.adobe.com/de/docs/experience-platform/data-lifecycle/ui/record-delete).
 
 ## Voraussetzungen {#prerequisites}
 
@@ -50,7 +50,7 @@ Bevor Sie beginnen, stellen Sie Folgendes sicher:
 - Die Adobe Experience Platform-Berechtigungen, die für die Datensätze und Aufbewahrungsaktionen erforderlich sind, die Sie verwenden möchten. Data Management-Agent-Kenntnisse verwenden Ihre bestehenden Experience Platform-Berechtigungen und gewähren keinen zusätzlichen Zugriff. In der [Übersicht über die Zugriffskontrolle](https://experienceleague.adobe.com/de/docs/experience-platform/access-control/home) finden Sie Informationen zur Funktionsweise von Adobe Experience Platform-Berechtigungen und -Rollen.
 - Das in CX Coworker installierte CRX-Plug-in für Adobe.
 
-Anweisungen zum Installieren von Plug-ins finden Sie im [Handbuch für die Coworker-Benutzeroberfläche](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Anweisungen zum Installieren von Plug-ins finden Sie im [Handbuch für die Coworker-Benutzeroberfläche](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide).
 
 ## Verwenden von Daten-Management-Agent-Kenntnissen {#use-the-data-management-agent}
 
@@ -62,13 +62,13 @@ Interagieren Sie über CX Coworker mit Daten-Management-Agent-Kenntnissen in nat
 
 So verwenden Sie Daten-Management-agentische Fähigkeiten:
 
-1. Navigieren Sie zu **[!UICONTROL CX Coworker]**. Weitere Informationen zum Zugriff finden Sie im Handbuch zur [Benutzeroberfläche für Mitarbeiter](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+1. Navigieren Sie zu **[!UICONTROL CX Coworker]**. Weitere Informationen zum Zugriff finden Sie im Handbuch zur [Benutzeroberfläche für Mitarbeiter](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide).
 1. Geben Sie eine Anforderung ein, die beschreibt, was Sie erreichen möchten.
 1. Überprüfen Sie die Ergebnisse und verwenden Sie Folgefragen, um Ihre Untersuchung fortzusetzen.
 
 Wenn eine Anfrage eine Data-Lake-Aufbewahrungsrichtlinie ändert, zeigen die Fähigkeiten die vorgeschlagene Auswirkung an und benötigen Ihre Bestätigung, bevor Sie die Änderung anwenden.
 
-Einen End-to-End-Workflow zum Identifizieren von Datensätzen, Analysieren der Auswirkungen auf Nutzung und Aufbewahrung und Verwalten von Data Lake-Aufbewahrungsrichtlinien finden Sie unter [Verwalten der Data Lake-Aufbewahrung](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
+Einen End-to-End-Workflow zum Identifizieren von Datensätzen, Analysieren der Auswirkungen auf Nutzung und Aufbewahrung und Verwalten von Data Lake-Aufbewahrungsrichtlinien finden Sie unter [Verwalten der Data Lake-Aufbewahrung](https://experienceleague.adobe.com/de/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
 
 ## Funktionsweise von Daten-Management-agenten {#how-the-data-management-agent-works}
 
@@ -80,6 +80,6 @@ Daten-Management-Agent-Fähigkeiten können Datensätze identifizieren, die sich
 
 ## Nächste Schritte {#next-steps}
 
-Anleitungen dazu, wie Sie mit den einzelnen Fähigkeiten die Data-Lake-Aufbewahrung in Ihren Experience-Ereignis-Datensätzen finden, analysieren und verwalten können, finden Sie unter [Verwalten der Data-Lake-Aufbewahrung](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
+Anleitungen dazu, wie Sie mit den einzelnen Fähigkeiten die Data-Lake-Aufbewahrung in Ihren Experience-Ereignis-Datensätzen finden, analysieren und verwalten können, finden Sie unter [Verwalten der Data-Lake-Aufbewahrung](https://experienceleague.adobe.com/de/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
 
-Weitere Informationen zur Funktionsweise von Data-Lake-Aufbewahrungsrichtlinien in Adobe Experience Platform, einschließlich Aufbewahrungsverhalten und Konfiguration, finden Sie im [Handbuch zur Erlebnisereignis-Datensatzaufbewahrung (TTL)](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
+Weitere Informationen zur Funktionsweise von Data-Lake-Aufbewahrungsrichtlinien in Adobe Experience Platform, einschließlich Aufbewahrungsverhalten und Konfiguration, finden Sie im [Handbuch zur Erlebnisereignis-Datensatzaufbewahrung (TTL)](https://experienceleague.adobe.com/de/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
